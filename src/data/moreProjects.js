@@ -1,0 +1,75 @@
+const gh = "https://github.com/bhumikau1605";
+
+// Smaller builds shown in the "more" wall. Newest first.
+const moreProjects = [
+  {
+    id: "shikshasetu",
+    title: "ShikshaSetu AI",
+    kind: "AI",
+    description: "A study workspace that turns your own notes into lessons, flashcards and practice.",
+    role: "Hackathon team: I built the frontend",
+    tech: ["React", "TypeScript"],
+    badge: "Still cooking",
+    code: `${gh}/ShikshaSetu-AI`,
+  },
+  {
+    id: "skillsetu",
+    title: "SkillSetu AI",
+    kind: "AI",
+    description: "A concept for multilingual skill interviews in Kannada, Hindi and English, with an admin dashboard.",
+    role: "Hackathon prototype, team of two",
+    tech: ["Next.js", "Tailwind", "Recharts"],
+    code: `${gh}/SkillSetu-AI`,
+  },
+  {
+    id: "infinitysearch",
+    title: "InfinitySearch",
+    kind: "Experiment",
+    description: "Search that works offline first, then asks nearby devices directly, with no central server.",
+    role: "Peer-to-peer experiment",
+    tech: ["React", "WebRTC", "PeerJS"],
+    badge: "Work in progress",
+    code: `${gh}/InfinitySearch`,
+  },
+  {
+    id: "logoforge",
+    title: "LogoForge",
+    kind: "AI",
+    description: "Describe a brand and get three logo ideas as SVGs. The hexagon colour wheel is built from scratch.",
+    role: "AI design tool",
+    tech: ["JavaScript", "Canvas", "Claude API"],
+    code: `${gh}/LogoForge`,
+  },
+  {
+    id: "churnplaybook",
+    title: "ChurnPlaybook",
+    kind: "Data",
+    description: "A neon command centre that scores customer health and shows who might leave next.",
+    role: "Customer dashboard",
+    tech: ["React", "Vite"],
+    code: `${gh}/churnplaybook`,
+    live: "https://churnplaybook.vercel.app/",
+  },
+  {
+    id: "pulse",
+    title: "Pulse",
+    kind: "Data",
+    description: "Drop in a CSV and see a startup's growth, funnel, retention and churn at a glance.",
+    role: "Startup metrics",
+    tech: ["JavaScript", "Chart.js"],
+    code: `${gh}/Pulse`,
+    live: "https://pulse-7hx0.onrender.com/",
+  },
+  {
+    id: "prism-analytics",
+    title: "Prism Analytics",
+    kind: "Data",
+    description: "User activity, retention and funnels in one very colourful, single-file dashboard.",
+    role: "Analytics dashboard",
+    tech: ["JavaScript", "Chart.js"],
+    code: `${gh}/PrismAnalytics`,
+    live: "https://bhumikau1605.github.io/PrismAnalytics/",
+  },
+];
+
+export default moreProjects;
